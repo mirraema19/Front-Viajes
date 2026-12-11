@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Traslados privados, seguros y confiables desde los aeropuertos de Huatulco, Puerto Escondido y Oaxaca a Bahías de Huatulco, Puerto Escondido, Mazunte, Zipolite, San Agustinillo y más destinos de la costa de Oaxaca."
+    />
+    <meta name="theme-color" content="#F6EEE3" />
+    <title>Huatulco &amp; Puerto Escondido Transfers</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Aplica el tema antes de pintar para evitar el parpadeo -->
+    <script>
+      ;(function () {
+        try {
+          var stored = localStorage.getItem('theme')
+          var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
+          if (dark) document.documentElement.classList.add('dark')
+          var lang = localStorage.getItem('lang')
+          if (lang === 'en' || lang === 'es') document.documentElement.lang = lang
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
